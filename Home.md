@@ -5,26 +5,42 @@ http://wiki.zeromq.org/whitepapers:measuring-performance
 
 Proceed whole installation as root, under /root folder.
 
-sudo -i                                               
+sudo -i
+                                          
 apt-get update
+
 apt-get git
+
 apt-get install build-essential
+
 apt-get install cmake libfftw3-dev libmbedtls-dev libboost-program-options-dev libconfig++-dev libsctp-dev
+
 apt-get install libzmq3-dev                      
+
 git clone https://github.com/srsLTE/srsLTE.git
+
 cd srsLTE
+
 mkdir build
+
 cd build
+
 cmake ../ 
+
 make
+
 make test
+
 make install
+
 ldconfig
+
 srslte_install_configs.sh user
 
 Open new terminal session as root (sudo –i) for each module:
 
 ip netns add ue1
+
 ip netns list
 
 ./srsepc/src/srsepc
