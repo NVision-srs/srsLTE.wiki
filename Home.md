@@ -1,4 +1,4 @@
-Installation of srsLTE Ubuntu 18.04
+# Installation of srsLTE Ubuntu 18.04 + ZeroMQ
 
 NOTE: Instead of real radio HW, installation used libzmq3-dev
 http://wiki.zeromq.org/whitepapers:measuring-performance
