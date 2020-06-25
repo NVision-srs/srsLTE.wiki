@@ -13,7 +13,7 @@ sudo -i
                                           
 apt-get update
 
-apt-get git
+apt-get install git
 
 apt-get install build-essential
 
