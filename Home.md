@@ -1,6 +1,9 @@
 # Installation of srsLTE Ubuntu 18.04 + ZeroMQ
 
-NOTE: Instead of real radio HW, installation used libzmq3-dev
+![](https://docs.srslte.com/en/latest/_images/basic_arch.png)
+
+NOTE: Instead of Software-defined radio board e.g. USRP B210, substitute RAN with libzmq3-dev
+
 http://wiki.zeromq.org/whitepapers:measuring-performance
 
 Proceed whole installation as root, under /root folder.
