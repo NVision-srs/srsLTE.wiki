@@ -1,4 +1,4 @@
-## Installation in steps on single machine
+## Installation of srsLTE with ZeroMQ to Ubuntu 18.04
 
 ![](https://docs.srslte.com/en/latest/_images/basic_arch.png)
 
