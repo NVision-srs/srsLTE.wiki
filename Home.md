@@ -3,7 +3,7 @@
 ![](https://docs.srslte.com/en/latest/_images/basic_arch.png)
 
 NOTE: Instead of Software-defined radio board e.g. USRP B210, substitute RAN(RF-Frontend) with ZeroMQ(libzmq3-dev)
-libzmq3-dev should be installed before start of srsLTE make.
+libzmq3-dev should be installed before start of srsLTE cmake.
 
 http://wiki.zeromq.org/whitepapers:measuring-performance
 
